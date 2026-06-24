@@ -15,7 +15,7 @@
  *   plugin_set_config         → 自定义配置保存
  *   plugin_on_config_change   → 配置变更回调
  *
- * @author Your Name
+ * @author tangcl
  * @license MIT
  */
 
